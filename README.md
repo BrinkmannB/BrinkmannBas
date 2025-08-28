@@ -31,6 +31,8 @@ Analytical mindset – connect dots between finance, ethics & tech
 
 Communicative – build trust across teams and stakeholders
 
-📫 Let’s connect
+📫 Let’s connect 
+E brinkmann.bas@icloud.com
+L www.linkedin.com/in/basbrinkmann
 
 LinkedIn
